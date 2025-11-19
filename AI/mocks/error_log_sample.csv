@@ -1,0 +1,2 @@
+timestamp,rfq_id,error_type,error_message,raw_email_snippet,action_taken
+2025-11-17T07:16:02+03:00,RFQ-20251117-0001,ParseError,Missing qty for second item,"Hello Alrouf ...","Notified #sales-ops"
