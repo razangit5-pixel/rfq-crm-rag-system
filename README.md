@@ -1,4 +1,4 @@
-# RFQ→CRM + Quotation Microservice + RAG — Starter Repo
+# RFQ→CRM + Quotation Microservice + RAG — 
 
 This repository is a starter kit to implement three tasks:
 
